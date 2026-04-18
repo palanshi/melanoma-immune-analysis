@@ -264,8 +264,8 @@ If you use this analysis or adapt the code, please cite the original dataset:
 
 ## Author
 
-**[Your Name]**
-BSc Biochemistry | [Your Institution]
+ANSHIKA PAL
+BSc Biochemistry | INSTITUTE OF HOME ECONOMICS,UNIVERSITY OF DELHI
 
 ---
 
