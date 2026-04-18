@@ -246,7 +246,6 @@ We used **limma** (Linear Models for Microarray Analysis) with **Benjamini-Hochb
 
 | Problem Encountered | What Caused It | How We Fixed It |
 |--------------------|----------------|-----------------|
-| Pasting R code into Linux terminal gave syntax errors | Linux terminal runs bash, not R — must type `R` first to enter R environment | Always type `R` and wait for `>` prompt before pasting R code |
 | Immune score range was only 0.109 (too narrow) | Averaging 19,090 genes compressed all variation | Switched to 6 key immune marker genes — range became 3.37 |
 | ssGSEA composite score also narrow (0.054) | Averaging 2,238 pathway scores had same compression effect | Abandoned composite ssGSEA; used focused cytotoxic gene signature instead |
 | GSVA package error: unused arguments | GSVA version ≥1.48 renamed `gsvaParam()` to `ssgseaParam()` for ssGSEA | Used `ssgseaParam()` with updated syntax |
